@@ -4,7 +4,7 @@ To extract basic information from a list of abstracts on databases published pos
 
 ## Methods:
 
-Followed protocol #2 - Data Collection
+Followed Protocol #2 - Data Collection
 
 ## Notes and Results:
 
