@@ -41,7 +41,7 @@ The five most common keywords for databases published in the last ten years are:
 **Potential Visualizations** : bar chart or pie chart
 
 
-The dataset used for this analysis was collected during the 2022 BAT102 class. The global dataset is available at the Hurwitz Lab at the University of Arizona
+
 The subset used for this analysis contains 111989 entries (1 entry per database). 
 The variables included in this analysis are defined below:
 
