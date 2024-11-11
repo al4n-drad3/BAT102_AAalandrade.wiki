@@ -42,13 +42,3 @@ The five most common keywords for databases published in the last ten years are:
 
 
 
-The subset used for this analysis contains 111989 entries (1 entry per database). 
-The variables included in this analysis are defined below:
-
-
-db_id : Unique identifier for the database in JL_DB dataset
-resource_name : Name of the database
-available : TRUE if the database is available online in 2024, FALSE if not
-first_publication : Date of the first article publication of the database
-keywords : specific descriptors within the article(s) categorizing the associated database
-
