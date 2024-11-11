@@ -8,9 +8,7 @@ Leverage keywords associated with each database publication to understand the tr
 
 1. What are the 5 most common keywords associated with old databases (published more than 20 years ago), databases published 10 to 20 years ago, and recent databases (published in the last 10 years)?
 
-**Hypothesis** : 
-
-The five most common keywords for databases published over 20 years ago are: cancer cell, genome, bacteria, genetic selection, mitochondrial DNA.
+**Hypothesis** : The five most common keywords for databases published over 20 years ago are: cancer cell, genome, bacteria, genetic selection, mitochondrial DNA.
 
 The five most common keywords for databases published 10-20 years ago are: gene editing, virus diseases, protein synthesis, enzyme, immune system. 
 
